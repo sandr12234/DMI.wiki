@@ -10,6 +10,6 @@ https://www.sharelatex.com/read/kghzqhzddgkz
 
 https://www.sharelatex.com/read/dwjdmhzpbmwh
 
-3. Sharekatex. ReLu (LaTex grafiki)
+3. Sharekatex. Funkcijas (Sigmoida un ReLu)
 
 https://www.sharelatex.com/read/zbqtwmbvxzcy
