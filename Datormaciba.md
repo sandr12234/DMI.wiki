@@ -9,3 +9,7 @@ https://www.sharelatex.com/read/kghzqhzddgkz
 2. Sharelatex. Sigmoida (LaTex grafiki)
 
 https://www.sharelatex.com/read/dwjdmhzpbmwh
+
+3. Sharekatex. ReLu (LaTex grafiki)
+
+https://www.sharelatex.com/read/zbqtwmbvxzcy
